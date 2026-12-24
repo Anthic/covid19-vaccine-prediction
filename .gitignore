@@ -67,5 +67,4 @@ Thumbs.db
 
 # Streamlit
 .streamlit/
-config.bat
 node_modules
